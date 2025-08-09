@@ -1,0 +1,73 @@
+
+
+        #maindiv{
+            background-color:black; 
+            border: 10px groove green;
+        }
+        hr{
+             height: 10px;
+              color: white;
+        }
+        .imgdiv{
+            border: double whitesmoke 5px;
+            margin-top: 5%;
+            margin-right: 40%;
+            margin-left: 41%;
+        }
+         #coupon{
+                height: 200px;
+                width: 30%;
+                background-color: rgb(8, 237, 237);
+                position: absolute;
+                margin-top: 10%;
+                margin-left: 45%;
+                z-index: 100%;
+            }
+        .info{
+            border: double whitesmoke 5px;
+            margin-top: 5%;
+            text-align: center;
+        }
+        .skills{
+            border: double whitesmoke 5px;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+          }
+        .hobbies{
+            text-align: center;
+            color: aqua;
+            
+             
+        }
+        .education{
+            border: double whitesmoke 5px;
+            
+            color: aqua;
+    
+        }
+        .contact{
+            border: double whitesmoke 5px;
+            color: aqua;
+            }
+            .contact>img{
+                justify-content: space-between;
+                padding: 15px 15px;
+                margin: 10px 10px;
+                
+            }
+           
+            .contact>a{
+               display:inline;
+               margin-left: 10%;
+                
+            }
+             .googlemap{
+                text-align: center;
+                justify-content: center;
+             }
+             .googlemap>h1{
+                text-align: center;
+             }
+        
+   
